@@ -1,0 +1,23 @@
+[
+  "RevolvingUtilizationOfUnsecuredLines",
+  "age",
+  "NumberOfTime30-59DaysPastDueNotWorse",
+  "DebtRatio",
+  "MonthlyIncome",
+  "NumberOfOpenCreditLinesAndLoans",
+  "NumberOfTimes90DaysLate",
+  "NumberRealEstateLoansOrLines",
+  "NumberOfTime60-89DaysPastDueNotWorse",
+  "NumberOfDependents",
+  "TotalPastDueEvents",
+  "HasSeriousDelinquency",
+  "EstimatedMonthlyDebt",
+  "IncomePerDependent",
+  "HighUtilization",
+  "RealEstateLoanRatio",
+  "AgeGroup_26-35",
+  "AgeGroup_36-45",
+  "AgeGroup_46-55",
+  "AgeGroup_56-65",
+  "AgeGroup_65+"
+]
